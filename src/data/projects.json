@@ -1,0 +1,76 @@
+[
+  {
+    "id": "kindred-client",
+    "title": "Kindred — Community Volunteering Platform",
+    "category": "Full-Stack",
+    "pitch": "Connecting volunteers across Bangladesh to organize local social-service drives, riverside cleanups, and blood donation camps.",
+    "problemAndRole": "Built as a full-stack web application enabling neighborhoods in Sylhet, Dhaka, and beyond to create, discover, and join verified community events with seamless responsive UX.",
+    "techStack": [
+      "React.js",
+      "Tailwind CSS",
+      "DaisyUI",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "Vercel"
+    ],
+    "image": "/assets/aistudio/Screenshot_9_7ca5b891.png",
+    "imageAlt": "Kindred community volunteering platform landing page showing Small Acts. Stronger Communities. hero section and Explore Events actions",
+    "liveUrl": "https://kindred-client2.vercel.app/",
+    "githubUrl": "https://github.com/raiyanrifath/kindred-client",
+    "featured": true,
+    "highlights": [
+      "Event discovery and creation workflow tailored for local drives in Bangladesh",
+      "Clean editorial typography and responsive mobile-first layout deployed on Vercel",
+      "RESTful API integration for live event counts and volunteer sign-ups"
+    ],
+    "year": "2026"
+  },
+  {
+    "id": "edumanagebd-seo",
+    "title": "EduManageBD — Technical SEO & Search Growth",
+    "category": "SEO & Growth",
+    "pitch": "Data-driven technical SEO, structured metadata, and search indexing optimization delivering measurable organic impressions.",
+    "problemAndRole": "Audited crawl health, structured query intent targeting, and optimized on-page semantics in Google Search Console to improve click-through rates and average keyword rankings.",
+    "techStack": [
+      "Google Search Console",
+      "Technical SEO",
+      "GEO",
+      "AEO",
+      "Schema Markup"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/raiyanrifath",
+    "featured": false,
+    "highlights": [
+      "1.67k total organic search impressions and 98 clicks tracked in 3-month window",
+      "5.9% average CTR with 11.8 average search position across targeted educational queries",
+      "Ongoing Core Web Vitals and sitemap indexing hygiene"
+    ],
+    "year": "2026"
+  },
+  {
+    "id": "better-auth-api-starter",
+    "title": "OAuth & Session Architecture with Better Auth",
+    "category": "Backend & Auth",
+    "pitch": "Production-ready social login and role-safe REST API scaffolding powered by Better Auth, Express.js, and PostgreSQL.",
+    "problemAndRole": "Designed secure Google OAuth 2.0 authentication and protected endpoint middleware for full-stack assignments and client web applications.",
+    "techStack": [
+      "Better Auth",
+      "TypeScript",
+      "Node.js",
+      "Express.js",
+      "PostgreSQL",
+      "REST API"
+    ],
+    "liveUrl": "",
+    "githubUrl": "https://github.com/raiyanrifath",
+    "featured": false,
+    "highlights": [
+      "Configured signIn.social Google provider flows with token verification",
+      "Structured session validation and relational database persistence",
+      "Clean client-server separation tested with Postman"
+    ],
+    "year": "2026"
+  }
+]
